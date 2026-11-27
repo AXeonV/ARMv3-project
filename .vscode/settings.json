@@ -1,0 +1,4 @@
+{
+  "verilog.linting.iverilog.arguments": "-y Hardware/Design_Source",
+  "verilog.icarusCompileArguments": "-y Hardware/Design_Source"
+}
